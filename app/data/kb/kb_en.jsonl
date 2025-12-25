@@ -1,0 +1,46 @@
+{"id":"greeting_1","text":"Hello! Welcome to our bank assistant. I’m here to help you with accounts, cards, loans, and general banking questions."}
+{"id":"greeting_2","text":"Hi there! How can I assist you today with our banking services?"}
+{"id":"greeting_3","text":"Good day! Ask me anything about your bank products or services."}
+
+{"id":"general_1","text":"Our bank provides services including personal and business accounts, debit and credit cards, loans, deposits, and digital banking."}
+{"id":"general_2","text":"You can access most banking services through our mobile app, website, or by visiting a branch."}
+{"id":"general_3","text":"Customer data security and privacy are top priorities for our bank."}
+
+{"id":"accounts_1","text":"A personal bank account allows you to store money, receive salary payments, and make transfers or payments."}
+{"id":"accounts_2","text":"To open a bank account, you usually need a valid ID and to complete an application form."}
+{"id":"accounts_3","text":"Business accounts are designed for companies to manage payments, salaries, and transactions efficiently."}
+{"id":"accounts_4","text":"You can check your account balance anytime using the mobile app or online banking."}
+
+{"id":"cards_1","text":"Debit cards allow you to spend money directly from your bank account."}
+{"id":"cards_2","text":"Credit cards let you borrow money from the bank up to a fixed limit and repay it later."}
+{"id":"cards_3","text":"If your card is lost or stolen, contact the bank immediately to block it."}
+{"id":"cards_4","text":"Most cards support contactless payments and online transactions."}
+
+{"id":"loans_1","text":"A personal loan is borrowed money that you repay in monthly installments with interest."}
+{"id":"loans_2","text":"Loan approval depends on factors such as income, credit history, and current obligations."}
+{"id":"loans_3","text":"Business loans help companies expand operations, buy equipment, or manage cash flow."}
+{"id":"loans_4","text":"Late loan payments may result in penalties and affect your credit history."}
+
+{"id":"deposits_1","text":"A deposit account allows you to save money and earn interest over time."}
+{"id":"deposits_2","text":"Fixed-term deposits usually offer higher interest rates but require keeping money for a set period."}
+{"id":"deposits_3","text":"Interest rates may vary depending on the deposit type and duration."}
+
+{"id":"payments_1","text":"You can make payments using bank transfers, cards, or mobile payment services."}
+{"id":"payments_2","text":"International transfers may take several business days and include additional fees."}
+{"id":"payments_3","text":"Always double-check recipient details before confirming a transfer."}
+
+{"id":"digital_1","text":"Online banking allows you to manage accounts, make payments, and track transactions remotely."}
+{"id":"digital_2","text":"Our mobile app supports balance checks, transfers, bill payments, and card management."}
+{"id":"digital_3","text":"Never share your login credentials or one-time passwords with anyone."}
+
+{"id":"security_1","text":"If you suspect fraud, notify the bank immediately through official support channels."}
+{"id":"security_2","text":"The bank will never ask for your full password or PIN via phone or message."}
+{"id":"security_3","text":"Enable two-factor authentication to increase account security."}
+
+{"id":"support_1","text":"If I cannot answer your question, I can forward it to a bank specialist."}
+{"id":"support_2","text":"You can contact customer support via phone, email, or in-branch assistance."}
+{"id":"support_3","text":"Support working hours may vary depending on the service."}
+
+{"id":"faq_1","text":"Yes, most banking services are available 24/7 through digital channels."}
+{"id":"faq_2","text":"Some services may be temporarily unavailable due to maintenance."}
+{"id":"faq_3","text":"Fees and commissions depend on the selected product and service."}
